@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>The Evangelical Africa Mission (TEAM)</title>
+    <meta name="description" content="The Evangelical Africa Mission (TEAM) is a foreign NGO based in Soroti, Uganda, working nationwide in religious activities, counseling, environmental conservation, Christian literacy, and community development." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --paper: #faf8f2;
+        --ink: #20241f;
+        --ink-soft: #4c5148;
+        --ink-faint: #767b70;
+        --green: #1e4634;
+        --green-deep: #143325;
+        --earth: #a0402a;
+        --lake: #1d5c7a;
+        --rule: #ddd8ca;
+        --rule-strong: #c9c2ae;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Public Sans", system-ui, -apple-system, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* Tricolour rule — hills, earth, lake */
+      .tricolour {
+        display: flex;
+        height: 6px;
+      }
+      .tricolour span { flex: 1; }
+      .tricolour .g { background: var(--green); flex: 2; }
+      .tricolour .e { background: var(--earth); }
+      .tricolour .l { background: var(--lake); }
+
+      /* ---------- Hero ---------- */
+      header.hero {
+        padding: 72px 0 56px;
+        border-bottom: 1px solid var(--rule);
+      }
+      .hero .status {
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--earth);
+        margin: 0 0 28px;
+      }
+      h1 {
+        font-family: "Spectral", Georgia, serif;
+        font-weight: 600;
+        font-size: clamp(2.6rem, 7.5vw, 4.6rem);
+        line-height: 1.08;
+        letter-spacing: -0.01em;
+        color: var(--green-deep);
+        margin: 0 0 18px;
+      }
+      h1 .team {
+        color: var(--earth);
+        white-space: nowrap;
+      }
+      .hero .mission {
+        font-family: "Spectral", Georgia, serif;
+        font-size: clamp(1.25rem, 3vw, 1.6rem);
+        font-weight: 500;
+        line-height: 1.45;
+        color: var(--ink);
+        max-width: 34em;
+        margin: 0 0 30px;
+      }
+      .hero .facts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 36px;
+        font-size: 15px;
+        color: var(--ink-soft);
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .hero .facts li strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      /* ---------- Sections ---------- */
+      section {
+        padding: 52px 0;
+        border-bottom: 1px solid var(--rule);
+      }
+      section:last-of-type { border-bottom: none; }
+      h2 {
+        font-family: "Spectral", Georgia, serif;
+        font-size: 1.55rem;
+        font-weight: 600;
+        color: var(--green-deep);
+        margin: 0 0 20px;
+      }
+      section p {
+        max-width: 38em;
+        margin: 0 0 16px;
+        color: var(--ink-soft);
+      }
+      section p strong { color: var(--ink); }
+
+      /* Work list */
+      .work-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        border-top: 1px solid var(--rule-strong);
+      }
+      .work-list li {
+        display: flex;
+        gap: 20px;
+        align-items: baseline;
+        padding: 18px 4px;
+        border-bottom: 1px solid var(--rule);
+      }
+      .work-list .num {
+        font-family: "Spectral", Georgia, serif;
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: var(--earth);
+        min-width: 2ch;
+      }
+      .work-list .item-name {
+        font-family: "Spectral", Georgia, serif;
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--ink);
+        display: block;
+        line-height: 1.3;
+      }
+      .work-list .item-desc {
+        display: block;
+        font-size: 15.5px;
+        color: var(--ink-soft);
+        margin-top: 3px;
+        max-width: 36em;
+      }
+      .work-list li:nth-child(2) .num { color: var(--lake); }
+      .work-list li:nth-child(3) .num { color: var(--green); }
+      .work-list li:nth-child(4) .num { color: var(--earth); }
+      .work-list li:nth-child(5) .num { color: var(--lake); }
+
+      /* Contact list */
+      .contact-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        max-width: 560px;
+      }
+      .contact-list li {
+        display: flex;
+        gap: 20px;
+        padding: 14px 4px;
+        border-bottom: 1px solid var(--rule);
+        align-items: baseline;
+      }
+      .contact-list li:first-child { border-top: 1px solid var(--rule-strong); }
+      .contact-list .label {
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--ink-faint);
+        min-width: 92px;
+        flex-shrink: 0;
+      }
+      .contact-list .value { color: var(--ink); }
+      .contact-list a {
+        color: var(--lake);
+        font-weight: 600;
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
+        padding: 4px 0;
+        display: inline-block;
+        min-height: 32px;
+      }
+      .contact-list a:hover, .contact-list a:focus-visible {
+        border-bottom-color: var(--lake);
+      }
+
+      /* ---------- Footer ---------- */
+      footer {
+        background: var(--green-deep);
+        color: #dfe7dd;
+        margin-top: 8px;
+      }
+      footer .wrap { padding-top: 44px; padding-bottom: 44px; }
+      footer .org {
+        font-family: "Spectral", Georgia, serif;
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #ffffff;
+        margin: 0 0 6px;
+      }
+      footer p {
+        margin: 0 0 4px;
+        font-size: 15px;
+        color: #b9c6b6;
+      }
+      footer a {
+        color: #ffffff;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        display: inline-block;
+        padding: 4px 0;
+        min-height: 32px;
+      }
+      footer .fine {
+        margin-top: 22px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255,255,255,0.18);
+        font-size: 13.5px;
+        color: #93a48f;
+      }
+
+      @media (max-width: 560px) {
+        header.hero { padding: 48px 0 40px; }
+        section { padding: 40px 0; }
+        .work-list li { gap: 14px; }
+        .contact-list li { flex-direction: column; gap: 2px; }
+        .contact-list .label { min-width: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tricolour" aria-hidden="true"><span class="g"></span><span class="e"></span><span class="l"></span></div>
+
+    <div class="wrap">
+      <header class="hero">
+        <p class="status">A Foreign NGO &middot; Uganda</p>
+        <h1>The Evangelical Africa Mission <span class="team">(TEAM)</span></h1>
+        <p class="mission">Serving communities across Uganda through faith, counsel, literacy, and care for creation &mdash; since 2017.</p>
+        <ul class="facts">
+          <li><strong>Established</strong> &mdash; 2017</li>
+          <li><strong>Based in</strong> &mdash; Soroti District, Eastern Uganda</li>
+          <li><strong>Reach</strong> &mdash; Nationwide</li>
+        </ul>
+      </header>
+
+      <main>
+        <section aria-labelledby="about-heading">
+          <h2 id="about-heading">About TEAM</h2>
+          <p>
+            The Evangelical Africa Mission (TEAM) is a foreign non-governmental organisation
+            operating in Uganda since 2017. From our base in Soroti District in eastern Uganda,
+            our work reaches communities across the whole country.
+          </p>
+          <p>
+            We work alongside local churches and communities &mdash; sharing the Christian faith,
+            supporting people through counseling, teaching reading and writing through Christian
+            literacy programmes, caring for the environment, and strengthening the communities
+            we serve.
+          </p>
+        </section>
+
+        <section aria-labelledby="work-heading">
+          <h2 id="work-heading">What We Do</h2>
+          <ol class="work-list">
+            <li>
+              <span class="num">1</span>
+              <span>
+                <span class="item-name">Religious Activities</span>
+                <span class="item-desc">Christian ministry carried out with and through local churches and communities.</span>
+              </span>
+            </li>
+            <li>
+              <span class="num">2</span>
+              <span>
+                <span class="item-name">Counseling Services</span>
+                <span class="item-desc">Guidance and support for individuals and families facing difficult seasons of life.</span>
+              </span>
+            </li>
+            <li>
+              <span class="num">3</span>
+              <span>
+                <span class="item-name">Environmental Conservation</span>
+                <span class="item-desc">Practical care for the land and natural surroundings of the communities we serve.</span>
+              </span>
+            </li>
+            <li>
+              <span class="num">4</span>
+              <span>
+                <span class="item-name">Christian Literacy Programmes</span>
+                <span class="item-desc">Teaching reading and writing, grounded in Christian education for children and adults.</span>
+              </span>
+            </li>
+            <li>
+              <span class="num">5</span>
+              <span>
+                <span class="item-name">Community Development</span>
+                <span class="item-desc">Working with communities to improve everyday life and long-term wellbeing.</span>
+              </span>
+            </li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="label">Email</span>
+              <span class="value"><a href="mailto:admin@team.ug">admin@team.ug</a></span>
+            </li>
+            <li>
+              <span class="label">Postal</span>
+              <span class="value">P.O. Box 21080, Kampala, Uganda</span>
+            </li>
+            <li>
+              <span class="label">Office</span>
+              <span class="value">Opiyai B Village, East Division, Soroti District, Uganda</span>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <p class="org">The Evangelical Africa Mission (TEAM)</p>
+        <p>P.O. Box 21080, Kampala &middot; Opiyai B Village, East Division, Soroti District, Uganda</p>
+        <p><a href="mailto:admin@team.ug">admin@team.ug</a></p>
+        <p class="fine">A foreign NGO operating in Uganda since 2017.</p>
+      </div>
+    </footer>
+  </body>
+</html>
